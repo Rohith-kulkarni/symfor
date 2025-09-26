@@ -1,25 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import Categories from "./components/Categories";
+import NavBar from "./components/Header";
+import HotRecipe from "./components/Intro";
 
-function App() {
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="flex flex-col w-screen min-h-100">
+      <NavBar />
+      <HotRecipe />
+      <Categories />
+      <div className="flex flex-col justify-center items-center">
+        <h1 className="text-5xl">Simple and tasty recipes</h1>
+        <div className="w-[50%]">
+          <p className="text-center">
+            Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean
+            commodo ligula eget dolor. Aenean massa. Cum sociis natoque
+            penatibus et magnis dis parturient montes, nascetur ridiculus mus.
+            Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem.
+            Nulla consequat massa quis enim. Donec pede justo, fringilla vel,
+            aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut,
+            imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede
+            mollis pretium.
+          </p>
+        </div>
+      </div>
     </div>
   );
-}
+};
 
 export default App;
